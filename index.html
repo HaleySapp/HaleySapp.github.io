@@ -376,6 +376,36 @@ nav {
 
 
 
+
+.marvel-rivals {
+    border-top: 4px solid var(--pink);
+}
+
+.marvel-rivals .project-preview {
+    display: block;
+    margin-top: 20px;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    overflow: hidden;
+    background: var(--card);
+    text-decoration: none;
+}
+
+.marvel-rivals .project-preview img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.marvel-rivals .project-preview span {
+    display: block;
+    padding: 10px 12px;
+    color: var(--muted);
+    font-size: .8rem;
+    text-align: center;
+}
+
+
 /* THESIS DEFENSE PHOTO */
 
 .defense-photo {
@@ -908,6 +938,54 @@ rel="noopener noreferrer">
 🎥 Watch Demo
 </a>
 
+</div>
+
+</article>
+
+
+
+<!-- MARVEL RIVALS -->
+
+<article class="project marvel-rivals">
+
+<div class="project-icon">🎮</div>
+
+<h3>Marvel Rivals Hero Win Rate Prediction</h3>
+
+<p>
+Collaborative machine learning project analyzing official competitive
+hero statistics to estimate win rates for unseen characters. The workflow
+includes data extraction, grouped cross-validation, hyperparameter
+optimization, an AutoML comparison, and reproducible Docker execution.
+</p>
+
+<p style="margin-top: 12px;">
+Analyzed 672 cleaned observations from 54 heroes and improved KNN test
+MAE by 5.59% through tuning. Results also revealed the limited predictive
+power of the available gameplay statistics.
+</p>
+
+<a class="project-preview" href="./marvel-rivals/">
+    <img src="./marvel-rivals/plots/hero_actual_vs_predicted.png"
+         alt="Official and predicted average win rates for 11 unseen Marvel Rivals heroes"
+         loading="lazy" width="3569" height="1765">
+    <span>Official vs. predicted hero win rates • Explore all nine visualizations</span>
+</a>
+
+<div class="tags">
+<span class="tag">Python</span>
+<span class="tag">Scikit-learn</span>
+<span class="tag">Pandas</span>
+<span class="tag">AutoGluon</span>
+<span class="tag">Data Analytics</span>
+<span class="tag">Hyperparameter Optimization</span>
+<span class="tag">Docker</span>
+</div>
+
+<div class="buttons">
+<a class="button primary-button" href="./marvel-rivals/">
+📊 View Results &amp; Graphs
+</a>
 </div>
 
 </article>
